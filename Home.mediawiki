@@ -1,2 +1,3 @@
 ==To Do==
 #Separate the options page into tabbed categories with a dedicated "About" category for non-options
+#Option to choose protocols where autolinker should apply (http, https, or everything possible)
