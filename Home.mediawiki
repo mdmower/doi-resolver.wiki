@@ -1,0 +1,2 @@
+==To Do==
+#Separate the options page into tabbed categories with a dedicated "About" category for non-options
