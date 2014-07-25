@@ -1,3 +1,3 @@
 ==To Do==
 #Optional use of Chrome Sync to synchronize settings across browsers
-#Custom resolver preview URLs should not both default to full string for less than 10 characters in one field
+#Move change log from Chrome Web Store to Option page in extension
