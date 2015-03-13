@@ -1,3 +1,2 @@
 ==To Do==
-#Optional use of Chrome Sync to synchronize settings across browsers
 #Move change log from Chrome Web Store to Option page in extension
